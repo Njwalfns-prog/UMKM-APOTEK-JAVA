@@ -1,0 +1,12 @@
+data_obat.txt
+OB001|Paracetamol|Tablet|2026-05-01|200|10000
+OB003|Vitamin C|Tablet|2027-01-10|200|3000
+OB004|Antimo|Sirup|2026-10-01|200|5000
+OB005|Entro Stop|Tablet|2027-01-01|200|3000
+OB007|Decolgen|Tablet|2026-01-30|150|6000
+OB008|Antasida Doen|Tablet|2027-10-01|200|3000
+OB009|Woods Pappermint|Sirup|2026-02-08|200|12000
+OB010|Betadine|Larrutan|2026-02-19|200|8000
+OB015|Infus|Cair|2026-10-11|150|20000
+OB014|Salep Gatal|Salep|2027-01-01|100|15000
+OB013|GPU|Minyak|2027-01-21|150|10000
